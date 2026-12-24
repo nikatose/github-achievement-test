@@ -1,2 +1,3 @@
 def test_example():
-    assert 1 + 1 == 2
+    result = 1 + 1
+    assert result == 2
