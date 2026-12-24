@@ -8,3 +8,6 @@ This project is actively being developed.
 - GitHub
 - Markdown
 - Open Source
+
+
+Composite action smoke test: clean change.
