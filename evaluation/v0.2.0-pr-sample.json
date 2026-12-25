@@ -1,0 +1,1344 @@
+{
+  "selection": "100 merged public PRs from 100 distinct repositories, merged 2026-09-01 through 2026-12-24. The candidate pool was queried without a title filter, then retained only PRs changing recognized test-file or CI/test-configuration paths; maximum 30 changed files per PR and one PR per repository. Selection follows a deterministic search order and is a convenience sample, not a random sample of all GitHub activity.",
+  "prs": [
+    {
+      "repo": "poketopia-lab/pokeemerald-expansion",
+      "number": 39,
+      "url": "https://github.com/poketopia-lab/pokeemerald-expansion/pull/39",
+      "title": "feat(move-editor): add Champions-style HPT4 move detail modal ([X])",
+      "created_at": "2026-12-24T23:59:56Z",
+      "merged_at": "2026-12-24T23:59:59Z",
+      "changed_files": 4,
+      "paths": [
+        "test/custom_move_editor_ui.c"
+      ]
+    },
+    {
+      "repo": "mmm13921/fleur-overclock",
+      "number": 14,
+      "url": "https://github.com/mmm13921/fleur-overclock/pull/14",
+      "title": "Merge EEVDF stages 1–2 into MEYS V9.1",
+      "created_at": "2026-12-24T23:59:42Z",
+      "merged_at": "2026-12-24T23:59:48Z",
+      "changed_files": 6,
+      "paths": [
+        ".github/workflows/eevdf-stage1.yml",
+        ".github/workflows/eevdf-stage2.yml"
+      ]
+    },
+    {
+      "repo": "iouchatti/reMath",
+      "number": 23,
+      "url": "https://github.com/iouchatti/reMath/pull/23",
+      "title": "Add experienced computer science course",
+      "created_at": "2026-12-24T23:59:37Z",
+      "merged_at": "2026-12-24T23:59:58Z",
+      "changed_files": 14,
+      "paths": [
+        "informatique/cours.test.js",
+        "math/service-workers.test.js"
+      ]
+    },
+    {
+      "repo": "jorgeluis594/yoyos",
+      "number": 707,
+      "url": "https://github.com/jorgeluis594/yoyos/pull/707",
+      "title": "Set up zones and delivery options one at a time in the app",
+      "created_at": "2026-12-24T23:59:35Z",
+      "merged_at": "2026-12-24T23:59:40Z",
+      "changed_files": 23,
+      "paths": [
+        "apps/core/src/features/delivery-settings/presentation/api-routes.integration.test.ts",
+        "apps/core/src/features/delivery-settings/presentation/mobile-options-adapter.integration.test.ts",
+        "apps/core/src/features/delivery-settings/presentation/options-routes.integration.test.ts",
+        "apps/mobile/src/components/peru-district-multi-select.test.tsx",
+        "apps/mobile/src/features/delivery-settings/application/delivery-settings.test.ts",
+        "apps/mobile/src/features/delivery-settings/infrastructure/delivery-settings-api.test.ts",
+        "apps/mobile/src/features/delivery-settings/presentation/agency-picker.test.tsx",
+        "apps/mobile/src/features/delivery-settings/presentation/delivery-settings-screen.test.tsx",
+        "apps/mobile/src/features/delivery-settings/presentation/delivery-zones-section.test.tsx",
+        "shared/peru-place-search.spec.mjs"
+      ]
+    },
+    {
+      "repo": "21Bhang/G-d-",
+      "number": 47,
+      "url": "https://github.com/21Bhang/G-d-/pull/47",
+      "title": "Keep story pages together in evaluation splits",
+      "created_at": "2026-12-24T23:59:33Z",
+      "merged_at": "2026-12-24T23:59:36Z",
+      "changed_files": 2,
+      "paths": [
+        "tests/test_split_leakage.py"
+      ]
+    },
+    {
+      "repo": "hrleyzh/codex-proxy",
+      "number": 33,
+      "url": "https://github.com/hrleyzh/codex-proxy/pull/33",
+      "title": "Continue queued WebSocket turns and prevent request starvation",
+      "created_at": "2026-12-24T23:59:33Z",
+      "merged_at": "2026-12-24T23:59:50Z",
+      "changed_files": 8,
+      "paths": [
+        "test/compaction-resume.test.ts",
+        "test/reliability.test.ts",
+        "test/upstream-router.test.ts"
+      ]
+    },
+    {
+      "repo": "aitoroses/telar-guild",
+      "number": 646,
+      "url": "https://github.com/aitoroses/telar-guild/pull/646",
+      "title": "chore(main): release 0.77.8",
+      "created_at": "2026-12-24T23:59:33Z",
+      "merged_at": "2026-12-24T23:59:39Z",
+      "changed_files": 10,
+      "paths": [
+        "package.json"
+      ]
+    },
+    {
+      "repo": "jamaly1882/project_mangment",
+      "number": 145,
+      "url": "https://github.com/jamaly1882/project_mangment/pull/145",
+      "title": "استيراد بنود المشروع من أي ملف وتحديد المدة الزمنية للعقد",
+      "created_at": "2026-12-24T23:59:32Z",
+      "merged_at": "2026-12-24T23:59:37Z",
+      "changed_files": 29,
+      "paths": [
+        "test/excel_boq_parser_test.dart"
+      ]
+    },
+    {
+      "repo": "gstamatakis95/argus-core",
+      "number": 107,
+      "url": "https://github.com/gstamatakis95/argus-core/pull/107",
+      "title": "Ask may say that nothing on record suggests something, rerank models read whole passages",
+      "created_at": "2026-12-24T23:59:28Z",
+      "merged_at": "2026-12-24T23:59:32Z",
+      "changed_files": 7,
+      "paths": [
+        "internal/ask/writer_test.go"
+      ]
+    },
+    {
+      "repo": "haroonmaqbool/hackx6-bin-bole",
+      "number": 1,
+      "url": "https://github.com/haroonmaqbool/hackx6-bin-bole/pull/1",
+      "title": "Docs: the live address is no longer written in the README, deploy guide or workflow",
+      "created_at": "2026-12-24T23:59:28Z",
+      "merged_at": "2026-12-24T23:59:41Z",
+      "changed_files": 4,
+      "paths": [
+        ".github/workflows/azure.yml"
+      ]
+    },
+    {
+      "repo": "DeandreT/frico",
+      "number": 192,
+      "url": "https://github.com/DeandreT/frico/pull/192",
+      "title": "Use verified helper snapshots and isolate fixture execution",
+      "created_at": "2026-12-24T23:59:27Z",
+      "merged_at": "2026-12-24T23:59:40Z",
+      "changed_files": 8,
+      "paths": [
+        "pyproject.toml",
+        "target/tests/_standalone_contract_cases.py",
+        "tests/test_offline_dsp.py"
+      ]
+    },
+    {
+      "repo": "Kommavineethkumar/mini-platform",
+      "number": 2535,
+      "url": "https://github.com/Kommavineethkumar/mini-platform/pull/2535",
+      "title": "Team rules: start one when a goal is reached or a poll closes",
+      "created_at": "2026-12-24T23:59:25Z",
+      "merged_at": "2026-12-24T23:59:30Z",
+      "changed_files": 14,
+      "paths": [
+        "ui/shell/src/frame/Rules.ui.test.ts",
+        "ui/shell/src/state/teamRules.e2e.test.ts",
+        "ui/shell/src/state/teamRules.test.ts",
+        "ui/shell/src/state/teamRulesRun.test.ts"
+      ]
+    },
+    {
+      "repo": "Namitchuke/ai-pm-learning-system",
+      "number": 9,
+      "url": "https://github.com/Namitchuke/ai-pm-learning-system/pull/9",
+      "title": "Up-to-date content, a clear next step each week, and safer content updates",
+      "created_at": "2026-12-24T23:59:23Z",
+      "merged_at": "2026-12-24T23:59:37Z",
+      "changed_files": 20,
+      "paths": [
+        "package.json",
+        "tests/node/api.test.js",
+        "tests/node/content.test.js"
+      ]
+    },
+    {
+      "repo": "UniXNU/QcomSdx70Baseband",
+      "number": 16,
+      "url": "https://github.com/UniXNU/QcomSdx70Baseband/pull/16",
+      "title": "fix(mpss): read SMEM 421 crash reason, publish link/SMP2P diagnostics, and drain TX queue on drop",
+      "created_at": "2026-12-24T23:59:20Z",
+      "merged_at": "2026-12-24T23:59:33Z",
+      "changed_files": 4,
+      "paths": [
+        "tests/test_sdx70_baseband.c"
+      ]
+    },
+    {
+      "repo": "gereyes/tienda-online",
+      "number": 6,
+      "url": "https://github.com/gereyes/tienda-online/pull/6",
+      "title": "feat: agregar catálogo, carrito y compra",
+      "created_at": "2026-12-24T23:59:16Z",
+      "merged_at": "2026-12-24T23:59:32Z",
+      "changed_files": 27,
+      "paths": [
+        "frontend/src/app/features/tienda/carrito/carrito.service.spec.ts",
+        "frontend/src/app/features/tienda/compras/compras.service.spec.ts"
+      ]
+    },
+    {
+      "repo": "ummalife/khandaq",
+      "number": 2240,
+      "url": "https://github.com/ummalife/khandaq/pull/2240",
+      "title": "infra: the founder of Khandaq Community gives admins its word and sets the roles they ask from the app (GRP-33)",
+      "created_at": "2026-12-24T23:59:16Z",
+      "merged_at": "2026-12-24T23:59:20Z",
+      "changed_files": 6,
+      "paths": [
+        "infra/community-founder/community_admin_test.c",
+        "infra/community-founder/community_links_test.c"
+      ]
+    },
+    {
+      "repo": "lucabose80-cmd/Frontline-Helion",
+      "number": 86,
+      "url": "https://github.com/lucabose80-cmd/Frontline-Helion/pull/86",
+      "title": "Release 0.6.42: Neuer Boden",
+      "created_at": "2026-12-24T23:59:16Z",
+      "merged_at": "2026-12-24T23:59:23Z",
+      "changed_files": 15,
+      "paths": [
+        "package.json",
+        "tests/smoke/app.spec.js",
+        "tests/unit/ground.test.js"
+      ]
+    },
+    {
+      "repo": "Rajkumar-Ravichandran/TraceBench",
+      "number": 318,
+      "url": "https://github.com/Rajkumar-Ravichandran/TraceBench/pull/318",
+      "title": "Portfolio vertical #104: instructor-discover-import",
+      "created_at": "2026-12-24T23:59:11Z",
+      "merged_at": "2026-12-24T23:59:57Z",
+      "changed_files": 12,
+      "paths": [
+        "tests/test_instructor_discover_import.py",
+        "tests/test_integrations_doc_importer_count.py",
+        "tests/test_portfolio_discover_smoke.py"
+      ]
+    },
+    {
+      "repo": "mbround18/helm-charts",
+      "number": 413,
+      "url": "https://github.com/mbround18/helm-charts/pull/413",
+      "title": "Update mbround18/paws digest to d5eae3e",
+      "created_at": "2026-12-24T23:59:11Z",
+      "merged_at": "2026-12-24T23:59:17Z",
+      "changed_files": 2,
+      "paths": [
+        ".github/workflows/gh-pages.yml",
+        ".github/workflows/helm.yml"
+      ]
+    },
+    {
+      "repo": "Aptyll/Zone-Control",
+      "number": 87,
+      "url": "https://github.com/Aptyll/Zone-Control/pull/87",
+      "title": "Save every match in the browser for the match history",
+      "created_at": "2026-12-24T23:59:09Z",
+      "merged_at": "2026-12-24T23:59:25Z",
+      "changed_files": 15,
+      "paths": [
+        "tests/history.test.ts"
+      ]
+    },
+    {
+      "repo": "SeayInsights/dream-cmd",
+      "number": 4,
+      "url": "https://github.com/SeayInsights/dream-cmd/pull/4",
+      "title": "Choose how agents and skills are imported",
+      "created_at": "2026-12-24T23:59:07Z",
+      "merged_at": "2026-12-24T23:59:12Z",
+      "changed_files": 7,
+      "paths": [
+        "src/components/AgentsPanel/AgentsPanel.test.tsx",
+        "src/components/AgentsPanel/skills.test.ts"
+      ]
+    },
+    {
+      "repo": "lrnzaga-sudo/financial-coach-finder",
+      "number": 6,
+      "url": "https://github.com/lrnzaga-sudo/financial-coach-finder/pull/6",
+      "title": "add In-platform messaging and Coach subscription tiers (featured listing, analytics) backend",
+      "created_at": "2026-12-24T23:59:07Z",
+      "merged_at": "2026-12-24T23:59:39Z",
+      "changed_files": 20,
+      "paths": [
+        "backend/tests/Feature/Api/MessagingTest.php",
+        "backend/tests/Feature/Api/SubscriptionTest.php"
+      ]
+    },
+    {
+      "repo": "Dannymjs-design/Realora",
+      "number": 139,
+      "url": "https://github.com/Dannymjs-design/Realora/pull/139",
+      "title": "1.84.5: insights on a player's page, smoother motion",
+      "created_at": "2026-12-24T23:59:04Z",
+      "merged_at": "2026-12-24T23:59:09Z",
+      "changed_files": 18,
+      "paths": [
+        "tests/_sx.js",
+        "tests/_sx179.js",
+        "tests/cards.js",
+        "tests/look_unit.js",
+        "tests/v1712_sx.js",
+        "tests/v171_sx_guard_unit.js",
+        "tests/v171_sx_ui_unit.js",
+        "tests/v1800_models_unit.js",
+        "tests/v180_home_guard_unit.js",
+        "tests/v185_motion.js",
+        "tests/v185_taps.js",
+        "tests/v186_insight_unit.js"
+      ]
+    },
+    {
+      "repo": "floqix/floqix",
+      "number": 144,
+      "url": "https://github.com/floqix/floqix/pull/144",
+      "title": "Move the toolbox into the host folder",
+      "created_at": "2026-12-24T23:59:04Z",
+      "merged_at": "2026-12-24T23:59:18Z",
+      "changed_files": 7,
+      "paths": [
+        ".github/workflows/host-image.yml"
+      ]
+    },
+    {
+      "repo": "shd101wyy/Yo",
+      "number": 2747,
+      "url": "https://github.com/shd101wyy/Yo/pull/2747",
+      "title": "fix(develop): `yo build` accepts the unsafe function #2745 added, and the fixture sweep counts the fixture #2743 added",
+      "created_at": "2026-12-24T23:59:03Z",
+      "merged_at": "2026-12-24T23:59:08Z",
+      "changed_files": 2,
+      "paths": [
+        "tests/internal/verifier-fixtures.test.yo"
+      ]
+    },
+    {
+      "repo": "Gluckcheeest/spend-ios",
+      "number": 5,
+      "url": "https://github.com/Gluckcheeest/spend-ios/pull/5",
+      "title": "Ближайшие списания: лента недели и месяц, список по дням, хватит ли денег",
+      "created_at": "2026-12-24T23:59:03Z",
+      "merged_at": "2026-12-24T23:59:05Z",
+      "changed_files": 18,
+      "paths": [
+        "android/app/src/test/java/com/gluckcheeest/spend/ScreensTest.kt"
+      ]
+    },
+    {
+      "repo": "mustafa-phd/cordis",
+      "number": 1518,
+      "url": "https://github.com/mustafa-phd/cordis/pull/1518",
+      "title": "fix(wasm,sdk): fix WASI HTTP overflow/asterisk bugs, timer hop/interval limits, and SDK hot-path allocations",
+      "created_at": "2026-12-24T23:59:02Z",
+      "merged_at": "2026-12-24T23:59:14Z",
+      "changed_files": 8,
+      "paths": [
+        "crates/cordis-package-sdk/tests/suite/runtime_and_rpc.rs",
+        "crates/cordis-package-wasm/tests/suite/bridges_and_e2e.rs",
+        "crates/cordis-package-wasm/tests/suite/common.rs",
+        "crates/cordis-package-wasm/tests/suite/wasi_http_proxy.rs"
+      ]
+    },
+    {
+      "repo": "inno-rs/embedded_innodb",
+      "number": 451,
+      "url": "https://github.com/inno-rs/embedded_innodb/pull/451",
+      "title": "btr: merges without the exclusive index latch",
+      "created_at": "2026-12-24T23:59:00Z",
+      "merged_at": "2026-12-24T23:59:05Z",
+      "changed_files": 23,
+      "paths": [
+        "spec/README.md",
+        "spec/src/latches.rs"
+      ]
+    },
+    {
+      "repo": "edwardridge/walled-city-gp",
+      "number": 5,
+      "url": "https://github.com/edwardridge/walled-city-gp/pull/5",
+      "title": "Overhaul: faster and smoother racing, new graphics, five tunes, four tracks",
+      "created_at": "2026-12-24T23:58:59Z",
+      "merged_at": "2026-12-24T23:59:51Z",
+      "changed_files": 24,
+      "paths": [
+        "test/drivers.test.mjs"
+      ]
+    },
+    {
+      "repo": "descoped/linked-data-store-project",
+      "number": 80,
+      "url": "https://github.com/descoped/linked-data-store-project/pull/80",
+      "title": "claude-code-action 1.0.298: a high severity security fix",
+      "created_at": "2026-12-24T23:58:59Z",
+      "merged_at": "2026-12-24T23:59:53Z",
+      "changed_files": 1,
+      "paths": [
+        ".github/workflows/claude.yml"
+      ]
+    },
+    {
+      "repo": "descoped/stride-application-project",
+      "number": 486,
+      "url": "https://github.com/descoped/stride-application-project/pull/486",
+      "title": "claude-code-action 1.0.298: a high severity security fix",
+      "created_at": "2026-12-24T23:58:59Z",
+      "merged_at": "2026-12-24T23:59:53Z",
+      "changed_files": 1,
+      "paths": [
+        ".github/workflows/claude.yml"
+      ]
+    },
+    {
+      "repo": "OBDb/Honda-CR-V-Hybrid",
+      "number": 271,
+      "url": "https://github.com/OBDb/Honda-CR-V-Hybrid/pull/271",
+      "title": "Update command data for Honda/CR-V Hybrid",
+      "created_at": "2026-12-24T23:58:58Z",
+      "merged_at": "2026-12-24T23:59:59Z",
+      "changed_files": 1,
+      "paths": [
+        "tests/test_cases/2026/commands/DA10.10.222660.yaml"
+      ]
+    },
+    {
+      "repo": "relacloud/designos-tailwind-example",
+      "number": 30,
+      "url": "https://github.com/relacloud/designos-tailwind-example/pull/30",
+      "title": "Pin Laravel workflow action",
+      "created_at": "2026-11-30T23:59:44Z",
+      "merged_at": "2026-11-30T23:59:48Z",
+      "changed_files": 1,
+      "paths": [
+        ".github/workflows/laravel-consumer.yml"
+      ]
+    },
+    {
+      "repo": "silverberdi/beastie-studio",
+      "number": 44,
+      "url": "https://github.com/silverberdi/beastie-studio/pull/44",
+      "title": "Juegos: cabecera estática y biblioteca responsive",
+      "created_at": "2026-11-30T23:59:44Z",
+      "merged_at": "2026-11-30T23:59:48Z",
+      "changed_files": 5,
+      "paths": [
+        "tests/browser-smoke.mjs",
+        "tests/smoke.test.mjs"
+      ]
+    },
+    {
+      "repo": "matrixarkai/TemporalStore",
+      "number": 3770,
+      "url": "https://github.com/matrixarkai/TemporalStore/pull/3770",
+      "title": "A peer rebuilt from a snapshot image reads every value without the write log",
+      "created_at": "2026-11-30T23:59:39Z",
+      "merged_at": "2026-11-30T23:59:47Z",
+      "changed_files": 4,
+      "paths": [
+        "crates/temporalstore-rust/src/raft/tests/a_snapshot_image_names_no_block_the_write_log_still_holds.rs"
+      ]
+    },
+    {
+      "repo": "Dislayka/FoxLauncher_apk",
+      "number": 1,
+      "url": "https://github.com/Dislayka/FoxLauncher_apk/pull/1",
+      "title": "Rebrand app as FoxLauncher",
+      "created_at": "2026-11-30T23:59:34Z",
+      "merged_at": "2026-11-30T23:59:45Z",
+      "changed_files": 2,
+      "paths": [
+        ".github/workflows/main.yml"
+      ]
+    },
+    {
+      "repo": "slimemat/ic_game",
+      "number": 71,
+      "url": "https://github.com/slimemat/ic_game/pull/71",
+      "title": "feat: adicionar fonte maior e adesivos de resposta agora podem ser tr…",
+      "created_at": "2026-11-30T23:59:31Z",
+      "merged_at": "2026-11-30T23:59:45Z",
+      "changed_files": 4,
+      "paths": [
+        "ic_game/src/game/logic/PatternRecognitionRules.test.js"
+      ]
+    },
+    {
+      "repo": "jfbloom22/open-webui-mcp-server",
+      "number": 7,
+      "url": "https://github.com/jfbloom22/open-webui-mcp-server/pull/7",
+      "title": "Add resource access grant management",
+      "created_at": "2026-11-30T23:59:27Z",
+      "merged_at": "2026-11-30T23:59:57Z",
+      "changed_files": 6,
+      "paths": [
+        "tests/test_client.py",
+        "tests/test_profiles.py"
+      ]
+    },
+    {
+      "repo": "jakeberberian/bd-xmas",
+      "number": 11,
+      "url": "https://github.com/jakeberberian/bd-xmas/pull/11",
+      "title": "Rollover: Start 2027, big red, type RESET",
+      "created_at": "2026-11-30T23:59:27Z",
+      "merged_at": "2026-11-30T23:59:29Z",
+      "changed_files": 3,
+      "paths": [
+        "test/test.js"
+      ]
+    },
+    {
+      "repo": "Volatella/auto_trp",
+      "number": 107,
+      "url": "https://github.com/Volatella/auto_trp/pull/107",
+      "title": "Test other addons' data three levels deep",
+      "created_at": "2026-11-30T23:59:25Z",
+      "merged_at": "2026-11-30T23:59:29Z",
+      "changed_files": 2,
+      "paths": [
+        "tests/run.lua"
+      ]
+    },
+    {
+      "repo": "umshere/RadioPassport",
+      "number": 34,
+      "url": "https://github.com/umshere/RadioPassport/pull/34",
+      "title": "Open the two-page Hall on unfolded phones (480px tall and up)",
+      "created_at": "2026-11-30T23:59:25Z",
+      "merged_at": "2026-11-30T23:59:54Z",
+      "changed_files": 4,
+      "paths": [
+        "tests/unit/hallSpread.test.ts"
+      ]
+    },
+    {
+      "repo": "thzero/library_server_service_grpc",
+      "number": 127,
+      "url": "https://github.com/thzero/library_server_service_grpc/pull/127",
+      "title": "Npm Publish - Version Update",
+      "created_at": "2026-11-30T23:59:22Z",
+      "merged_at": "2026-11-30T23:59:26Z",
+      "changed_files": 1,
+      "paths": [
+        "package.json"
+      ]
+    },
+    {
+      "repo": "Sibhimanyu/squeak",
+      "number": 577,
+      "url": "https://github.com/Sibhimanyu/squeak/pull/577",
+      "title": "addons: process-liveness observer moves into the external add-ons (06.3c)",
+      "created_at": "2026-11-30T23:59:20Z",
+      "merged_at": "2026-11-30T23:59:33Z",
+      "changed_files": 17,
+      "paths": [
+        "addons/claude-external/index.test.ts",
+        "addons/external-shared/process-liveness.test.ts",
+        "src/addons-guard.test.ts",
+        "src/fleet/process-table.test.ts"
+      ]
+    },
+    {
+      "repo": "santos-igor/infra-tools-24",
+      "number": 6,
+      "url": "https://github.com/santos-igor/infra-tools-24/pull/6",
+      "title": "Release 2.3.1",
+      "created_at": "2026-11-30T23:59:19Z",
+      "merged_at": "2026-11-30T23:59:26Z",
+      "changed_files": 1,
+      "paths": [
+        "pyproject.toml"
+      ]
+    },
+    {
+      "repo": "GrochowskiMichal/Moduo",
+      "number": 1057,
+      "url": "https://github.com/GrochowskiMichal/Moduo/pull/1057",
+      "title": "Require Chat: View for anw_question and filter its item by key scope",
+      "created_at": "2026-11-30T23:59:15Z",
+      "merged_at": "2026-11-30T23:59:21Z",
+      "changed_files": 6,
+      "paths": [
+        "supabase/functions/moduo-mcp/anw-questions.test.ts",
+        "supabase/functions/moduo-mcp/anw.test.ts",
+        "supabase/tests/anw_questions.test.sql"
+      ]
+    },
+    {
+      "repo": "SidneyCirinoSF/apd-validador",
+      "number": 18,
+      "url": "https://github.com/SidneyCirinoSF/apd-validador/pull/18",
+      "title": "CLI com menu e passo a passo (apd/cli.py)",
+      "created_at": "2026-11-30T23:59:08Z",
+      "merged_at": "2026-11-30T23:59:23Z",
+      "changed_files": 3,
+      "paths": [
+        "tests/test_cli.py"
+      ]
+    },
+    {
+      "repo": "nycguy/saco-coast-watch",
+      "number": 9,
+      "url": "https://github.com/nycguy/saco-coast-watch/pull/9",
+      "title": "Assert Camp Ellis available badge state",
+      "created_at": "2026-11-30T23:59:08Z",
+      "merged_at": "2026-11-30T23:59:14Z",
+      "changed_files": 1,
+      "paths": [
+        "tests/camp_ellis_forecast_smoke.py"
+      ]
+    },
+    {
+      "repo": "idodekerobo/draft",
+      "number": 144,
+      "url": "https://github.com/idodekerobo/draft/pull/144",
+      "title": "feat: improving activity tab design for synthesis transcripts",
+      "created_at": "2026-11-30T23:59:04Z",
+      "merged_at": "2026-11-30T23:59:18Z",
+      "changed_files": 28,
+      "paths": [
+        "backend/src/__tests__/activity/run-detail-route.test.ts",
+        "backend/src/__tests__/activity/run-detail.test.ts",
+        "backend/src/__tests__/routines/workflow/callback.test.ts",
+        "core/src/__tests__/harnesses/claude/parse-live-line.test.ts",
+        "core/src/__tests__/harnesses/codex/parse-exec-line.test.ts",
+        "shared-ui/src/activity/ActivityPanel.test.tsx",
+        "shared-ui/src/activity/RunDetailView.test.tsx"
+      ]
+    },
+    {
+      "repo": "liferay-one/liferay-portal",
+      "number": 1819,
+      "url": "https://github.com/liferay-one/liferay-portal/pull/1819",
+      "title": "LPD-109320 List the subscription upgrades that a project can buy",
+      "created_at": "2026-11-30T23:59:03Z",
+      "merged_at": "2026-11-30T23:59:43Z",
+      "changed_files": 25,
+      "paths": [
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/ProjectRestControllerTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/model/EntitlementTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/model/SubscriptionUpgradeTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/service/EntitlementServiceTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/service/SubscriptionUpgradeServiceTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/subscription/upgrade/AIHubStudioSubscriptionUpgradeCheckerTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/subscription/upgrade/CMPSubscriptionUpgradeCheckerTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/subscription/upgrade/SubscriptionUpgradeCheckerHelperTest.java",
+        "workspaces/liferay-one-workspace/client-extensions/liferay-one-etc-spring-boot/src/test/java/com/liferay/one/subscription/upgrade/SubscriptionUpgradeCheckerTestUtil.java"
+      ]
+    },
+    {
+      "repo": "respinozav/pedidos.distribuidoratridente.cl",
+      "number": 71,
+      "url": "https://github.com/respinozav/pedidos.distribuidoratridente.cl/pull/71",
+      "title": "Qa",
+      "created_at": "2026-11-30T23:59:01Z",
+      "merged_at": "2026-11-30T23:59:12Z",
+      "changed_files": 14,
+      "paths": [
+        ".github/workflows/deploy.yml",
+        "backend/tests/run_all_tests.py",
+        "backend/tests/test_mejorar_imagen_ia.py",
+        "backend/tests/test_product_search.py"
+      ]
+    },
+    {
+      "repo": "thorwhalen/speech-match",
+      "number": 12,
+      "url": "https://github.com/thorwhalen/speech-match/pull/12",
+      "title": "adaptTolerance: learner-adaptive tolerance as a pure staircase (v0.4.0)",
+      "created_at": "2026-11-30T23:58:56Z",
+      "merged_at": "2026-11-30T23:59:55Z",
+      "changed_files": 6,
+      "paths": [
+        "package.json",
+        "tests/adapt.test.ts"
+      ]
+    },
+    {
+      "repo": "Viviana-M/gestion-obras-SECAR",
+      "number": 56,
+      "url": "https://github.com/Viviana-M/gestion-obras-SECAR/pull/56",
+      "title": "Informe de costos congelado en ventana aparte (botón desde el período enviado)",
+      "created_at": "2026-11-30T23:58:53Z",
+      "merged_at": "2026-11-30T23:59:00Z",
+      "changed_files": 4,
+      "paths": [
+        "tests/Feature/BolsasCongeladasEnviadoTest.php"
+      ]
+    },
+    {
+      "repo": "KHWook/2dgame1",
+      "number": 27,
+      "url": "https://github.com/KHWook/2dgame1/pull/27",
+      "title": "검토 수정 B: 용어 통일, 짧은 설명, 한 가지 메뉴 틀",
+      "created_at": "2026-11-30T23:58:53Z",
+      "merged_at": "2026-11-30T23:58:56Z",
+      "changed_files": 26,
+      "paths": [
+        "tools/gear_test.gd",
+        "tools/layout_test.gd",
+        "tools/online_test.gd",
+        "tools/rules_test.gd",
+        "tools/touch_test.gd"
+      ]
+    },
+    {
+      "repo": "girapphe/memostem-plugins",
+      "number": 75,
+      "url": "https://github.com/girapphe/memostem-plugins/pull/75",
+      "title": "Align plugin guidance with hosted MemoStem MCP",
+      "created_at": "2026-11-30T23:58:53Z",
+      "merged_at": "2026-11-30T23:59:49Z",
+      "changed_files": 11,
+      "paths": [
+        "scripts/validate.test.mjs"
+      ]
+    },
+    {
+      "repo": "fariqsutikno/arifwaris",
+      "number": 79,
+      "url": "https://github.com/fariqsutikno/arifwaris/pull/79",
+      "title": "feat(amin): saklar VITE_AMIN_AKTIF, mati bawaan",
+      "created_at": "2026-11-30T23:58:52Z",
+      "merged_at": "2026-11-30T23:59:17Z",
+      "changed_files": 8,
+      "paths": [
+        "apps/web/src/__tests__/aminKetersediaan.test.ts"
+      ]
+    },
+    {
+      "repo": "legel/deepearth",
+      "number": 75,
+      "url": "https://github.com/legel/deepearth/pull/75",
+      "title": "FluxFill: query head and OlmoEarth v1.3 at towers",
+      "created_at": "2026-10-31T23:59:53Z",
+      "merged_at": "2026-10-31T23:59:55Z",
+      "changed_files": 6,
+      "paths": [
+        "models/flux/fill/model/tests/test_query_head.py"
+      ]
+    },
+    {
+      "repo": "apavlex/adhelloleadsos",
+      "number": 458,
+      "url": "https://github.com/apavlex/adhelloleadsos/pull/458",
+      "title": "Speed up hops: safe intent prefetch + gate maps (1.0.670)",
+      "created_at": "2026-10-31T23:59:49Z",
+      "merged_at": "2026-10-31T23:59:54Z",
+      "changed_files": 7,
+      "paths": [
+        "package.json",
+        "tests/navPrefetchIdle.test.js",
+        "tests/workspaceSettingsNav.test.js"
+      ]
+    },
+    {
+      "repo": "JPBattaglia/NinoSite",
+      "number": 52,
+      "url": "https://github.com/JPBattaglia/NinoSite/pull/52",
+      "title": "Stage 14: automatic garment-colour check; 4XL/5XL and bumper sticker",
+      "created_at": "2026-10-31T23:59:45Z",
+      "merged_at": "2026-10-31T23:59:48Z",
+      "changed_files": 3,
+      "paths": [
+        "commerce-api/test/expand.test.mjs"
+      ]
+    },
+    {
+      "repo": "br-publications/br-publications-frontend",
+      "number": 28,
+      "url": "https://github.com/br-publications/br-publications-frontend/pull/28",
+      "title": "fix for vulnerability",
+      "created_at": "2026-10-31T23:59:44Z",
+      "merged_at": "2026-10-31T23:59:54Z",
+      "changed_files": 2,
+      "paths": [
+        "package.json"
+      ]
+    },
+    {
+      "repo": "garnerat/bookmark-lab",
+      "number": 14,
+      "url": "https://github.com/garnerat/bookmark-lab/pull/14",
+      "title": "Add the test honesty checker demo for 2026-10-31",
+      "created_at": "2026-10-31T23:59:42Z",
+      "merged_at": "2026-10-31T23:59:50Z",
+      "changed_files": 8,
+      "paths": [
+        "demos/2026-10-31-test-honesty-checker/package.json"
+      ]
+    },
+    {
+      "repo": "Grovskiy/jellyfish-portfolio",
+      "number": 7,
+      "url": "https://github.com/Grovskiy/jellyfish-portfolio/pull/7",
+      "title": "Add interactive archive reconstructions",
+      "created_at": "2026-10-31T23:59:41Z",
+      "merged_at": "2026-10-31T23:59:43Z",
+      "changed_files": 26,
+      "paths": [
+        "scripts/site.test.mjs"
+      ]
+    },
+    {
+      "repo": "libviprs/libviprs",
+      "number": 1369,
+      "url": "https://github.com/libviprs/libviprs/pull/1369",
+      "title": "Move the direct tiff pin to 0.11.3 so one tiff resolves",
+      "created_at": "2026-10-31T23:59:36Z",
+      "merged_at": "2026-10-31T23:59:41Z",
+      "changed_files": 4,
+      "paths": [
+        "tests/dependency_policy.rs"
+      ]
+    },
+    {
+      "repo": "aiassistsecure/opensalon",
+      "number": 343,
+      "url": "https://github.com/aiassistsecure/opensalon/pull/343",
+      "title": "Settings: salon profile editing + the box's honest state",
+      "created_at": "2026-10-31T23:59:29Z",
+      "merged_at": "2026-10-31T23:59:34Z",
+      "changed_files": 5,
+      "paths": [
+        "webui/test_settings_page.py"
+      ]
+    },
+    {
+      "repo": "aminghuf/chapterwise",
+      "number": 3,
+      "url": "https://github.com/aminghuf/chapterwise/pull/3",
+      "title": "feat: phase 3 - personal Telegram bot with daily delivery at 07:30",
+      "created_at": "2026-10-31T23:59:25Z",
+      "merged_at": "2026-10-31T23:59:33Z",
+      "changed_files": 22,
+      "paths": [
+        ".github/workflows/ci.yml",
+        "pyproject.toml",
+        "tests/test_bot.py",
+        "tests/test_delivery.py",
+        "tests/test_jobs.py",
+        "tests/test_telegram_format.py",
+        "tests/test_web.py"
+      ]
+    },
+    {
+      "repo": "cihanatak/BurnMeter",
+      "number": 4,
+      "url": "https://github.com/cihanatak/BurnMeter/pull/4",
+      "title": "Release 0.3.7: opens on your figures at once, a fresh install's first load, 12/24/48 h windows",
+      "created_at": "2026-10-31T23:59:19Z",
+      "merged_at": "2026-10-31T23:59:44Z",
+      "changed_files": 16,
+      "paths": [
+        "electron/package.json",
+        "pyproject.toml",
+        "tests/dashboard_render.test.mjs",
+        "tests/test_burn_windows.py",
+        "tests/test_first_load.py"
+      ]
+    },
+    {
+      "repo": "stevekinney/corvidae",
+      "number": 905,
+      "url": "https://github.com/stevekinney/corvidae/pull/905",
+      "title": "Fix Interborough typecheck after COR-1889 removed the seed option",
+      "created_at": "2026-10-31T23:59:19Z",
+      "merged_at": "2026-10-31T23:59:39Z",
+      "changed_files": 1,
+      "paths": [
+        "applications/interborough/src/host/host-plugin-content.test.ts"
+      ]
+    },
+    {
+      "repo": "Mr-Tat/CE-Addition-simple",
+      "number": 8,
+      "url": "https://github.com/Mr-Tat/CE-Addition-simple/pull/8",
+      "title": "style(demo): bouton 3 vies framboise légèrement mauve, Mort subite rouge",
+      "created_at": "2026-10-31T23:59:18Z",
+      "merged_at": "2026-10-31T23:59:46Z",
+      "changed_files": 2,
+      "paths": [
+        "tests/demo-3-vies.test.mjs"
+      ]
+    },
+    {
+      "repo": "mindlindevelopersia/factura",
+      "number": 19,
+      "url": "https://github.com/mindlindevelopersia/factura/pull/19",
+      "title": "Cuentas: une los pagos de 2D (Valentín Italiano) aunque su bloque tenga el encabezado roto",
+      "created_at": "2026-10-31T23:59:13Z",
+      "merged_at": "2026-10-31T23:59:26Z",
+      "changed_files": 4,
+      "paths": [
+        "lib/inversores/cuentas.test.ts"
+      ]
+    },
+    {
+      "repo": "amalali44/Cin-Match",
+      "number": 1,
+      "url": "https://github.com/amalali44/Cin-Match/pull/1",
+      "title": "add PySpark and SQL data pipeline",
+      "created_at": "2026-10-31T23:59:12Z",
+      "merged_at": "2026-10-31T23:59:43Z",
+      "changed_files": 16,
+      "paths": [
+        ".github/workflows/ci.yml",
+        "pyproject.toml",
+        "tests/test_etl_config.py",
+        "tests/test_etl_spark.py"
+      ]
+    },
+    {
+      "repo": "mjbernalv/genai-project-sea-20262",
+      "number": 5,
+      "url": "https://github.com/mjbernalv/genai-project-sea-20262/pull/5",
+      "title": "Add complete dataset",
+      "created_at": "2026-10-31T23:59:11Z",
+      "merged_at": "2026-10-31T23:59:18Z",
+      "changed_files": 1,
+      "paths": [
+        "tests/eval_dataset.json"
+      ]
+    },
+    {
+      "repo": "fzn0x/mixmusic",
+      "number": 66,
+      "url": "https://github.com/fzn0x/mixmusic/pull/66",
+      "title": "chore: license MixMusic under MIT or GPLv3",
+      "created_at": "2026-10-31T23:59:09Z",
+      "merged_at": "2026-10-31T23:59:43Z",
+      "changed_files": 7,
+      "paths": [
+        "package.json"
+      ]
+    },
+    {
+      "repo": "nhannt3-gif/tu-ho-so",
+      "number": 448,
+      "url": "https://github.com/nhannt3-gif/tu-ho-so/pull/448",
+      "title": "3.429: K4 Mẫu 06 sau giải ngân chọn Tất cả / Lần 1; dọn bàn giao cũ; chốt lại mốc",
+      "created_at": "2026-10-31T23:59:07Z",
+      "merged_at": "2026-10-31T23:59:12Z",
+      "changed_files": 24,
+      "paths": [
+        "tests/README.md",
+        "tests/do_moc.json",
+        "tests/hoiquy2.js",
+        "tests/hoiquy_moc.json",
+        "tests/t348.js"
+      ]
+    },
+    {
+      "repo": "Xrpassassin/burn-city",
+      "number": 502,
+      "url": "https://github.com/Xrpassassin/burn-city/pull/502",
+      "title": "Reward Homefront exploration with bounded one-time Field Survey contracts",
+      "created_at": "2026-10-31T23:59:01Z",
+      "merged_at": "2026-10-31T23:59:50Z",
+      "changed_files": 10,
+      "paths": [
+        ".github/workflows/homefront-core-test.yml",
+        "package.json",
+        "server/homefront-field-surveys.test.js",
+        "test/homefront-field-survey-api-sim.js",
+        "test/homefront-graveyard-3d.test.mjs"
+      ]
+    },
+    {
+      "repo": "judas-priest/mini-midi-synth",
+      "number": 26,
+      "url": "https://github.com/judas-priest/mini-midi-synth/pull/26",
+      "title": "perf: DSP performance fixes — LTO, legacy FX unstick, control-rate compressor, sine LUT, honest dsp%",
+      "created_at": "2026-10-31T23:59:00Z",
+      "merged_at": "2026-10-31T23:59:03Z",
+      "changed_files": 13,
+      "paths": [
+        "tests/golden/fx_chain_engine_hashes.txt",
+        "tests/golden/preset_hashes.txt"
+      ]
+    },
+    {
+      "repo": "Horalix/table-magic-ordering-e4035476",
+      "number": 8,
+      "url": "https://github.com/Horalix/table-magic-ordering-e4035476/pull/8",
+      "title": "fix: a phone on an older version no longer sticks on \"Page not found\"",
+      "created_at": "2026-10-31T23:58:49Z",
+      "merged_at": "2026-10-31T23:59:00Z",
+      "changed_files": 6,
+      "paths": [
+        "src/lib/app-update.test.ts"
+      ]
+    },
+    {
+      "repo": "colemak1/mythras-character-forge",
+      "number": 68,
+      "url": "https://github.com/colemak1/mythras-character-forge/pull/68",
+      "title": "Preserve wound damage and correct effect stacking",
+      "created_at": "2026-10-31T23:58:47Z",
+      "merged_at": "2026-10-31T23:58:53Z",
+      "changed_files": 6,
+      "paths": [
+        "tests/core-batch-1.cjs",
+        "tests/rules-smoke.cjs"
+      ]
+    },
+    {
+      "repo": "OBDb/Ford-F-150",
+      "number": 1994,
+      "url": "https://github.com/OBDb/Ford-F-150/pull/1994",
+      "title": "Update command data for Ford/F-150",
+      "created_at": "2026-10-31T23:58:41Z",
+      "merged_at": "2026-10-31T23:59:30Z",
+      "changed_files": 1,
+      "paths": [
+        "tests/test_cases/2010/commands/7E0.0143.yaml"
+      ]
+    },
+    {
+      "repo": "mitkogeorgiev17/StorageLens",
+      "number": 92,
+      "url": "https://github.com/mitkogeorgiev17/StorageLens/pull/92",
+      "title": "feat(ui,app): Duplicates screen with keep-one picker",
+      "created_at": "2026-10-31T23:58:41Z",
+      "merged_at": "2026-10-31T23:58:44Z",
+      "changed_files": 12,
+      "paths": [
+        "ui/tests/duplicates.test.ts"
+      ]
+    },
+    {
+      "repo": "OscarMeMe/kompisduellen",
+      "number": 98,
+      "url": "https://github.com/OscarMeMe/kompisduellen/pull/98",
+      "title": "Imposterjakten, steg 2: diskussion, redo-markering, nedräkning och omröstning",
+      "created_at": "2026-10-31T23:58:39Z",
+      "merged_at": "2026-10-31T23:58:42Z",
+      "changed_files": 11,
+      "paths": [
+        "src/lib/imposterjakten.test.ts",
+        "src/lib/meddelanden.test.ts"
+      ]
+    },
+    {
+      "repo": "epnews/epnews-website",
+      "number": 188,
+      "url": "https://github.com/epnews/epnews-website/pull/188",
+      "title": "Add eight explicit LNG causality and cost-benefit research gates",
+      "created_at": "2026-10-31T23:58:39Z",
+      "merged_at": "2026-10-31T23:59:47Z",
+      "changed_files": 4,
+      "paths": [
+        "scripts/test_chaos_meter.cjs"
+      ]
+    },
+    {
+      "repo": "Your-Business-Today/YourBusinessToday",
+      "number": 269,
+      "url": "https://github.com/Your-Business-Today/YourBusinessToday/pull/269",
+      "title": "Record each client's continuity storage and the copy they opened",
+      "created_at": "2026-10-31T23:58:38Z",
+      "merged_at": "2026-10-31T23:59:30Z",
+      "changed_files": 14,
+      "paths": [
+        "src/lib/data/continuityCopy.test.ts"
+      ]
+    },
+    {
+      "repo": "icefoxtail/AP------",
+      "number": 1109,
+      "url": "https://github.com/icefoxtail/AP------/pull/1109",
+      "title": "fix(ci): scope legacy finalqa test gate and restore diff5 fixture isolation",
+      "created_at": "2026-10-31T23:58:34Z",
+      "merged_at": "2026-10-31T23:58:41Z",
+      "changed_files": 2,
+      "paths": [
+        "tests/archive-difficulty5-register.test.mjs"
+      ]
+    },
+    {
+      "repo": "VictorMoni/TodoApp",
+      "number": 3,
+      "url": "https://github.com/VictorMoni/TodoApp/pull/3",
+      "title": "Redesign ToDo with a focused workspace and progress overview",
+      "created_at": "2026-10-31T23:58:33Z",
+      "merged_at": "2026-10-31T23:59:50Z",
+      "changed_files": 13,
+      "paths": [
+        "tests/tasks.test.mjs"
+      ]
+    },
+    {
+      "repo": "yuliia1024/easy_cook.backend",
+      "number": 19,
+      "url": "https://github.com/yuliia1024/easy_cook.backend/pull/19",
+      "title": "Feat/chat reply progress",
+      "created_at": "2026-10-31T23:58:33Z",
+      "merged_at": "2026-10-31T23:58:41Z",
+      "changed_files": 13,
+      "paths": [
+        "src/common/utils/progress.spec.ts",
+        "src/entrypoints/api/chat-stream.spec.ts",
+        "src/modules/services/chat-orchestrator/chat-orchestrator.service.spec.ts",
+        "src/modules/services/menu/menu-planner.service.spec.ts",
+        "test/conversations.e2e-spec.ts",
+        "test/seed-data.e2e-spec.ts"
+      ]
+    },
+    {
+      "repo": "sdmillard/Go-West-",
+      "number": 152,
+      "url": "https://github.com/sdmillard/Go-West-/pull/152",
+      "title": "Walking: 50 lb packs, and packs slow walkers only past 80% full",
+      "created_at": "2026-10-31T23:58:30Z",
+      "merged_at": "2026-10-31T23:58:37Z",
+      "changed_files": 18,
+      "paths": [
+        "tests/current_journey_policy.gd",
+        "tests/play_style_baseline.gd",
+        "tests/test_current_policy.gd",
+        "tests/test_departures.gd",
+        "tests/test_horse_loads.gd",
+        "tests/test_meat_accounting.gd",
+        "tests/test_mounts.gd",
+        "tests/test_nutrition_pack_recovery.gd",
+        "tests/test_wagon_guards.gd",
+        "tests/test_walking.gd"
+      ]
+    },
+    {
+      "repo": "CTalkobt/mmemu",
+      "number": 145,
+      "url": "https://github.com/CTalkobt/mmemu/pull/145",
+      "title": "fix: SID hard sync, ring modulation and OSC3 per reSID (refs #124)",
+      "created_at": "2026-10-31T23:58:28Z",
+      "merged_at": "2026-10-31T23:59:42Z",
+      "changed_files": 5,
+      "paths": [
+        "src/plugins/devices/sid6581/test/test_combined_waveforms.cpp"
+      ]
+    },
+    {
+      "repo": "Voltir/grit",
+      "number": 233,
+      "url": "https://github.com/Voltir/grit/pull/233",
+      "title": "eval harness: a bench trial's usage and cost come from its result line",
+      "created_at": "2026-10-31T23:58:26Z",
+      "merged_at": "2026-10-31T23:58:29Z",
+      "changed_files": 7,
+      "paths": [
+        "eval/harness/test/src/bench/ConsumedTests.scala",
+        "eval/harness/test/src/bench/RigTests.scala",
+        "eval/harness/test/src/bench/Streams.scala",
+        "extensions/models/test/src/AnthropicRatesTests.scala"
+      ]
+    },
+    {
+      "repo": "zaidejjo/zz",
+      "number": 167,
+      "url": "https://github.com/zaidejjo/zz/pull/167",
+      "title": "fix/deterministic warning order",
+      "created_at": "2026-09-30T23:59:49Z",
+      "merged_at": "2026-09-30T23:59:57Z",
+      "changed_files": 4,
+      "paths": [
+        "crates/zz_checker/tests/type_check_tests.rs"
+      ]
+    },
+    {
+      "repo": "chequepa/vinndex",
+      "number": 191,
+      "url": "https://github.com/chequepa/vinndex/pull/191",
+      "title": "fix(precios): una vinoteca que no cambió un precio en 60 días no compite",
+      "created_at": "2026-09-30T23:59:47Z",
+      "merged_at": "2026-09-30T23:59:50Z",
+      "changed_files": 11,
+      "paths": [
+        ".github/workflows/daily-scrape.yml"
+      ]
+    },
+    {
+      "repo": "PodioTickets/backend",
+      "number": 204,
+      "url": "https://github.com/PodioTickets/backend/pull/204",
+      "title": "fix: pix",
+      "created_at": "2026-09-30T23:59:37Z",
+      "merged_at": "2026-09-30T23:59:50Z",
+      "changed_files": 3,
+      "paths": [
+        "src/app/orders/__tests__/orders-expiration.service.int.spec.ts"
+      ]
+    },
+    {
+      "repo": "JOJO165556/cryptotracker-lab",
+      "number": 16,
+      "url": "https://github.com/JOJO165556/cryptotracker-lab/pull/16",
+      "title": "feat(frontend): dashboard de visualisation",
+      "created_at": "2026-09-30T23:59:36Z",
+      "merged_at": "2026-09-30T23:59:46Z",
+      "changed_files": 19,
+      "paths": [
+        "scripts/test_data_simple.py"
+      ]
+    },
+    {
+      "repo": "anon987654321/pub4",
+      "number": 610,
+      "url": "https://github.com/anon987654321/pub4/pull/610",
+      "title": "prevent partial melodic tts fallback",
+      "created_at": "2026-09-30T23:59:28Z",
+      "merged_at": "2026-09-30T23:59:38Z",
+      "changed_files": 2,
+      "paths": [
+        "MASTER/test/test_melodic_concat.rb"
+      ]
+    },
+    {
+      "repo": "Braand-web/coden",
+      "number": 62,
+      "url": "https://github.com/Braand-web/coden/pull/62",
+      "title": "feat: direction artistique distincte, partage de projet par lien, parcours de première création",
+      "created_at": "2026-09-30T23:59:26Z",
+      "merged_at": "2026-09-30T23:59:32Z",
+      "changed_files": 25,
+      "paths": [
+        "src/components/first-run-guide.test.tsx",
+        "src/lib/first-run.test.ts",
+        "src/services/project-duplicate.test.ts",
+        "src/services/project-share.test.ts",
+        "src/services/reliability-metrics.test.ts",
+        "src/services/sandbox/design-diversity.test.ts"
+      ]
+    },
+    {
+      "repo": "PodioTickets/frontend",
+      "number": 341,
+      "url": "https://github.com/PodioTickets/frontend/pull/341",
+      "title": "fix: pix",
+      "created_at": "2026-09-30T23:59:23Z",
+      "merged_at": "2026-09-30T23:59:32Z",
+      "changed_files": 4,
+      "paths": [
+        "src/lib/__tests__/activityPeriod.test.ts"
+      ]
+    },
+    {
+      "repo": "R4yHarris/github-agent-roster",
+      "number": 98,
+      "url": "https://github.com/R4yHarris/github-agent-roster/pull/98",
+      "title": "[agent] accept planner TASK already written",
+      "created_at": "2026-09-30T23:59:22Z",
+      "merged_at": "2026-09-30T23:59:51Z",
+      "changed_files": 17,
+      "paths": [
+        "tests/builtin.test.mjs",
+        "tests/fixtures/planner-task-92.md",
+        "tests/planner-task.test.mjs",
+        "tests/planner.test.mjs"
+      ]
+    },
+    {
+      "repo": "natecross123/NathansPhotography",
+      "number": 1,
+      "url": "https://github.com/natecross123/NathansPhotography/pull/1",
+      "title": "Build Nathan Crossdale editorial photography portfolio (Next.js + TypeScript + Tailwind)",
+      "created_at": "2026-09-30T23:59:19Z",
+      "merged_at": "2026-09-30T23:59:37Z",
+      "changed_files": 12,
+      "paths": [
+        "package.json"
+      ]
+    },
+    {
+      "repo": "flaience/sisag",
+      "number": 465,
+      "url": "https://github.com/flaience/sisag/pull/465",
+      "title": "feat(whatsapp): add staff access management UI",
+      "created_at": "2026-09-30T23:59:19Z",
+      "merged_at": "2026-09-30T23:59:27Z",
+      "changed_files": 7,
+      "paths": [
+        "src/modules/assistant/WhatsAppStaffAccessManagementUi.boundary.test.ts"
+      ]
+    },
+    {
+      "repo": "caisergan/monocode",
+      "number": 9,
+      "url": "https://github.com/caisergan/monocode/pull/9",
+      "title": "Find sessions by id in the sessions list and import sheet",
+      "created_at": "2026-09-30T23:59:14Z",
+      "merged_at": "2026-09-30T23:59:44Z",
+      "changed_files": 6,
+      "paths": [
+        "src/features/sessions/data/sessionHistory.test.ts",
+        "src/features/sessions/ui/ImportSessionDialog.test.ts"
+      ]
+    },
+    {
+      "repo": "acg-box/decodex",
+      "number": 2166,
+      "url": "https://github.com/acg-box/decodex/pull/2166",
+      "title": "Make Agent test dependencies and fixtures explicit",
+      "created_at": "2026-09-30T23:59:13Z",
+      "merged_at": "2026-09-30T23:59:44Z",
+      "changed_files": 11,
+      "paths": [
+        "database/src/agent/tests/activity.rs",
+        "database/src/agent/tests/dispatch_refusals.rs",
+        "database/src/agent/tests/inbox_carryover.rs",
+        "database/src/agent/tests/native_turns.rs",
+        "database/src/agent/tests/partial_output.rs",
+        "database/src/agent/tests/reasoning_summary.rs",
+        "database/src/agent/tests/request_payloads.rs",
+        "database/src/agent/tests/steer_receipts.rs",
+        "database/src/agent/tests/task_references.rs",
+        "database/src/agent/tests/turn_execution.rs"
+      ]
+    },
+    {
+      "repo": "CivicTechTO/toronto-bids",
+      "number": 232,
+      "url": "https://github.com/CivicTechTO/toronto-bids/pull/232",
+      "title": "Extraction errors fail the nightly step; restore hst_basis; fix title_source stamping; skip mock postings; drop dead helpers",
+      "created_at": "2026-09-30T23:59:12Z",
+      "merged_at": "2026-09-30T23:59:59Z",
+      "changed_files": 17,
+      "paths": [
+        "scrapers/tests/test_ariba_attachments.py",
+        "scrapers/tests/test_db.py",
+        "scrapers/tests/test_extraction.py",
+        "scrapers/tests/test_nightly.py",
+        "scrapers/tests/test_pre_ariba_titles.py",
+        "scrapers/tests/test_title.py"
+      ]
+    }
+  ]
+}
