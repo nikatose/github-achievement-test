@@ -16,6 +16,6 @@ jobs:
         with:
           fetch-depth: 0
       - name: Run Test Integrity Guard composite action
-        uses: nikatose/test-integrity-guard@79b1ed70047e270062c0fb29ae1d22ac233ae604
+        uses: nikatose/test-integrity-guard@v0.2.0
         with:
           fail-on: warning
