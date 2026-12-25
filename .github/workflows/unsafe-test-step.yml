@@ -1,0 +1,13 @@
+name: Intentional multiline test step
+
+on:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run the test suite
+        run: |
+          python -m unittest
+        continue-on-error: true
