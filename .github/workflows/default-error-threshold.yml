@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "tests/default-threshold/**"
+      - ".github/workflows/unsafe-test-step.yml"
 
 permissions:
   contents: read
