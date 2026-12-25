@@ -1,0 +1,20 @@
+name: Test Integrity Guard default error threshold
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "tests/default-threshold/**"
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run the composite action with its declared defaults
+        uses: nikatose/test-integrity-guard@v0.2.0
